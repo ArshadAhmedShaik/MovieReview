@@ -1,0 +1,15 @@
+<%- include("./partials/header") %>
+    <div class="movie-details">
+        <img src="<%= movie.image %>" alt="<%= movie.title %> poster">
+        <h1>
+            <%= movie.title %>
+        </h1>
+        <p><strong>Genre:</strong>
+            <%= movie.genre %>
+        </p>
+        <p><strong>Rating:</strong>
+            <%= movie.rating %>
+        </p>
+        <a href="/movies" style="font-size: 1.5rem">⬅ Back to list</a>
+    </div>
+    <%- include("./partials/footer") %>

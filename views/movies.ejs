@@ -1,0 +1,16 @@
+<%- include("./partials/header") %>
+<h1>🎬 Movie List <%= genre ? `(${genre})` : "" %></h1>
+
+<div class="movie-list">
+    <% for (let m of movies) { %>
+        <div class="movie-card">
+            <img src="<%= m.image %>" alt="<%= m.title %> poster">
+            <h2><a href="/movies/<%= m.id %>"><%= m.title %></a></h2>
+            <p>Genre: <%= m.genre %></p>
+            <p>⭐ Rating: <%= m.rating %></p>
+        </div>
+    <% } %>
+</div>
+
+
+<%- include("./partials/footer") %>
